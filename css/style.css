@@ -28,7 +28,6 @@ img {
 
 /* 큰 배경 이미지 */
 .big-bg {
-    /* background-image: url("../image/main-bg.jpg"); */
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
@@ -81,4 +80,32 @@ img {
 
 .main-nav li {
     margin-left: 36px;
+}
+
+.main-nav a {
+    color: #432;
+}
+
+.main-nav a:hover{
+    color: #0bd;
+}
+
+/* -------------------------------Home-------------------------------- */
+body {
+    background-image: url("../image/main-bg.jpg");
+    min-height: 100vh;
+}
+
+.home-content .page-title {
+    text-transform: none;
+}
+
+.home-content {
+    text-align: center;
+    margin-top: 10%;
+}
+
+.home-content p {
+    font-size: 1.125rem;
+    margin: 10px 0 42px;
 }

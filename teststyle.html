@@ -32,9 +32,29 @@
         .cls1 {
             margin: 10px 20px;
         }
+
+        a[target] {
+            background: yellow;
+        }
+        a:first-of-type {
+            color:green
+        }
+        a:nth-of-type(3) {
+            background: cyan;
+        }
+        a[href="https://www.daum.net"] {
+            text-decoration: line-through;
+        }
     </style>
 </head>
 <body>
+    <div>
+        <h2>사이트 목록</h2>
+        <a href="https://www.naver.com">Naver</a><br>
+        <a href="https://www.nate.com" target="_black">Nate</a><br>
+        <a href="https://www.daum.net">Daum</a>
+
+    </div>
     <div id="div1">
         <h2>Hello</h2>
         <p>안농하세오?</p>
